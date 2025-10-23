@@ -1,0 +1,11 @@
+{
+    "name": "Rutas CLI",
+    "short_name": "Rutas",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "A Flutter web application for route planning.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
